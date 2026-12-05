@@ -24,7 +24,7 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "@types/node": "catalog:",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "knip": "6.48.0",
     "lefthook": "catalog:"
   }

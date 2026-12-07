@@ -16,7 +16,7 @@
     "@typescript-eslint/parser": "catalog:",
     "eslint": "catalog:",
     "typescript": "catalog:",
-    "vue-eslint-parser": "10.4.2"
+    "vue-eslint-parser": "10.5.1"
   },
   "peerDependencies": {
     "eslint": ">=9"

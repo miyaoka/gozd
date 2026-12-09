@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "@types/node": "catalog:",
-    "linguist-languages": "9.5.0",
+    "linguist-languages": "9.6.0",
     "shiki": "4.6.0"
   },
   "peerDependencies": {

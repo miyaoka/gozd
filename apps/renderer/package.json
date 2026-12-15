@@ -60,7 +60,7 @@
     "tailwindcss": "catalog:",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "typescript": "catalog:",
-    "unplugin-icons": "24.0.0",
+    "unplugin-icons": "24.0.1",
     "vite": "catalog:",
     "vitest": "5.1.2",
     "vitest-browser-vue": "3.1.0",

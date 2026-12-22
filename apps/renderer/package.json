@@ -56,7 +56,7 @@
     "eslint-plugin-better-tailwindcss": "4.12.0",
     "eslint-plugin-unused-imports": "catalog:",
     "eslint-plugin-vue": "10.13.0",
-    "playwright": "1.66.0",
+    "playwright": "1.66.1",
     "tailwindcss": "catalog:",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "typescript": "catalog:",

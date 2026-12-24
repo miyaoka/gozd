@@ -58,7 +58,7 @@
     "eslint-plugin-vue": "10.13.0",
     "playwright": "1.66.0",
     "tailwindcss": "catalog:",
-    "tsrs": "0.25.0-ts7.1.0-beta",
+    "tsrs": "7.1.0",
     "typescript": "catalog:",
     "unplugin-icons": "24.0.1",
     "vite": "catalog:",

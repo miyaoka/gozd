@@ -15,7 +15,7 @@
     "@types/bun": "catalog:",
     "@types/node": "catalog:",
     "linguist-languages": "9.6.0",
-    "shiki": "4.8.2"
+    "shiki": "4.8.3"
   },
   "peerDependencies": {
     "shiki": "^4.0.0"

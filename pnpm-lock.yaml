@@ -276,8 +276,8 @@ importers:
         specifier: 'catalog:'
         version: 26.6.12
       chroma-js:
-        specifier: 3.3.1
-        version: 3.3.1
+        specifier: 3.3.2
+        version: 3.3.2
 
   packages/eslint-plugin:
     devDependencies:
@@ -2502,8 +2502,8 @@ packages:
     resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
     engines: {node: '>=18'}
 
-  chroma-js@3.3.1:
-    resolution: {integrity: sha512-OzGdylIgK3a5XZHrWxpajE9AbyclNjz0Uo5sT6z+RD5e5vGwyvohhFV/ddU+v41cEGxc4kcN5AyV0R6lYdz6MA==}
+  chroma-js@3.3.2:
+    resolution: {integrity: sha512-A8vynXvin4ju3Md8XwI+JK0JAU0esTsKwnQcSB5wZkMwNJwMROpaK/8HdGuJKmTQ7KO50Yjs3PZlBGs4KnEiLg==}
 
   chromium-pickle-js@0.2.0:
     resolution: {integrity: sha512-1R5Fho+jBq0DDydt+/vHWj5KJNJCKdARKOCwZUen84I5BreWoLqRLANH1U87eJy1tiASPtMnGqJJq0ZsLoRPOw==}
@@ -4791,7 +4791,7 @@ snapshots:
   '@adobe/leonardo-contrast-colors@1.1.0':
     dependencies:
       apca-w3: 0.1.9
-      chroma-js: 3.3.1
+      chroma-js: 3.3.2
       ciebase: 0.1.1
       ciecam02: 0.4.6
       hsluv: 1.0.2
@@ -6685,7 +6685,7 @@ snapshots:
 
   chownr@3.0.0: {}
 
-  chroma-js@3.3.1: {}
+  chroma-js@3.3.2: {}
 
   chromium-pickle-js@0.2.0: {}
 
@@ -7832,7 +7832,7 @@ snapshots:
 
   material-icon-theme@5.41.0:
     dependencies:
-      chroma-js: 3.3.1
+      chroma-js: 3.3.2
 
   math-intrinsics@1.1.0: {}
 

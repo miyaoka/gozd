@@ -58,7 +58,7 @@ jobs:
       # 現れたものは何でも commit されて auto merge で無審査に main へ入る
       - name: Create or update fix PR
         id: cpr
-        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
+        uses: peter-evans/create-pull-request@ed93a59139395e0bda6bede05b747788823fdab4 # v8.1.7
         with:
           token: ${{ steps.app-token.outputs.token }}
           base: main
